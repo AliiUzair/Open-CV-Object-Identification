@@ -38,6 +38,7 @@ def draw_result(frame, contour, features, result, reason=""):
         f"PERIMETER: {features['perimeter']}",
         f"WIDTH: {features['width']}",
         f"HEIGHT: {features['height']}",
+        f"Center x,y:{features['Center_x']},{features['Center_y']}",
         f"RESULT: {result}",
     ]
     if reason:
