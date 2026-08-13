@@ -49,11 +49,11 @@ while True:
         frame = draw_result(frame, contour, features, result, reason)
     else:
         cv2.putText(
-            frame, "No gear detected",
+            frame, "No object detected",
             (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 0, 255), 2
         )
 
-    cv2.imshow("Gear Inspection", frame)
+    cv2.imshow("Object Inspection", frame)
     if cv2.waitKey(1) & 0xFF == ord('q'):
         break
 
