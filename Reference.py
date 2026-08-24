@@ -1,6 +1,6 @@
 import cv2
 import json
-from Object_Defection import getfeatures, getcontours
+from Object_utilities import getfeatures, getcontours
 
 REFERENCE_FILE = "reference.json"
 

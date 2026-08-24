@@ -1,7 +1,7 @@
 
 import json
 import cv2
-from Object_Defection import getfeatures, getcontours, draw_result
+from Object_utilities import getfeatures, getcontours, draw_result
 
 REFERENCE_FILE = "reference.json"
 TOLERANCE_PERCENT = 10  # allow 5% difference from the reference gear
